@@ -49,7 +49,7 @@ As I researched the specifics of the OTel metrics standardizations, I compared w
 
 To experiment with these new metrics so that my metrics could come closer to the OTel standards, I added time-based request duration buckets and a histogram to record individual HTTP request durations across said buckets. Then, I added two new buckets to my Pizza Grafana Dashboard. The first displays the 95th percentile of HTTP request duration over time. This makes it much easier to see the response time below which approx. 95% of requests are being completed. If a certain request is taking much longer than most other requests, I can spot it and find the problem much more quickly. The second displays the distribution of HTTP request durations, allowing me to visualize how frequently requests fall within different response-time ranges. These additions to my metrics provide a more detailed understanding of the HTTP requests that are being sent through my system. This allows me to better identify any security or performance issues that may arise within the system much more quickly than my regular HTTP metric panel could allow me. 
 
-![New Panels](jwt-pizza-service/newGrafanaPanels.png)
+![New Panels](./newGrafanaPanels.png)
 steps:
 1. create new branch
 2. 
