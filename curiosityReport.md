@@ -62,7 +62,20 @@ To experiment with these new metrics so that my metrics could come closer to the
 3. Record each request's duration during metric collection
 4. Include histogram's tracked information in metrics output
 5. Create new HTTP panels ('HTTP Request Duration Distribution' and 'HTTP Latency')
-6. Compare new panels to original latency metric!
+```
+histogram_quantile(
+  0.95,
+  sum by (le) (
+    rate(http_server_request_duration_seconds_bucket[5m])
+  )
+)
+```
+```
+sum by (le) (
+  rate(http_server_request_duration_seconds_bucket[5m])
+)
+```
+7. Compare new panels to original latency metric!
 
 #### Other differences between my metrics implementation and OpenTelemetry standards:
 - OTel encourages including many attributes when describing measurements. My metrics, while useful, don't provide much additional context outside of where the metric originated.
