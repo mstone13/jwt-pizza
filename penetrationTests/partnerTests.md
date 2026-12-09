@@ -48,5 +48,5 @@ Partner: Ethan Collier
 |Classification| AO7 - Authentication Failure |
 |Severity| 0 |
 |Description| Attempts to utilize a JWT token that belongs to another user, admin, or franchisee were unsuccessful. All responses returned a 401 "Unauthorized" response. |
-|Images|![JWT Authorization Failure](PartnerIncorrecJWTFailure.png)|
+|Images|![JWT Authorization Failure](PartnerIncorrectJWTFailure.png)|
 |Corrections| No corrections necessary as the attack did not succeed. |
