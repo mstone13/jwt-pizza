@@ -25,8 +25,28 @@ Partner: Ethan Collier
 | --- | --- |
 |Date|Decenber 9, 2026|
 |Target|https://pizza.trobarg329.click/|
+|Classification| AO1 - Broken Access Control/Price Manipulation |
+|Severity| 1 |
+|Description| A user order was manipulated to cost 0 bitcoin. |
+|Images|![Price Change Success](PartnerPriceChangeSuccess.png)|
+|Corrections| Validation of prices and menu items on the backend is necessary, as well as calculations of those prices. |
+
+|Item|Result|
+| --- | --- |
+|Date|Decenber 9, 2026|
+|Target|https://pizza.trobarg329.click/|
 |Classification| AO5 - Injection |
 |Severity| 0 |
 |Description| Various attempts to inject information into the database through SQL injections were unsuccessful. All attempts received a 404 'unknown user' response. |
 |Images|![SQL Attack Failure](PartnerFailedSQL.png)|
 |Corrections| No corrections necessary as the attack did not succeed. It is still advisable to sanitize all user inputs before calling the database. |
+
+|Item|Result|
+| --- | --- |
+|Date|Decenber 9, 2026|
+|Target|https://pizza.trobarg329.click/|
+|Classification| AO7 - Authentication Failure |
+|Severity| 0 |
+|Description| Attempts to utilize a JWT token that belongs to another user, admin, or franchisee were unsuccessful. All responses returned a 401 "Unauthorized" response. |
+|Images|![JWT Authorization Failure](PartnerIncorrecJWTFailure.png)|
+|Corrections| No corrections necessary as the attack did not succeed. |
