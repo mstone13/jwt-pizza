@@ -217,7 +217,7 @@ _Methodology note: I was unable to get the Burp Suite proxy browser to connect (
 Additional note: When testing various attacks on Megan's site, orders I placed declaring price 0 were recorded at the true menu price, so the "$0 order" bypass didn't work.
 
 
-## Combined Learnings
+## Summary of Learnings
 
 ### Ethan
 
